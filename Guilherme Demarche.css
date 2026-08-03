@@ -1,14 +1,10 @@
-/* =========================================
-   Reset Básico e Variáveis (Tema Preto e Dourado)
-   ========================================= */
 :root {
-  --primary-color: #D4AF37; /* Dourado elegante */
-  --primary-hover: #AA8C2C; /* Dourado escuro para interações */
-  --bg-color: #0D0D0D; /* Fundo preto principal */
-  --bg-light: #171717; /* Fundo preto ligeiramente mais claro para seções */
-  /* Mantive os nomes das variáveis de texto, mas inverti as cores para o modo escuro */
-  --text-dark: #F5F5F5; /* Texto principal (agora claro) */
-  --text-light: #B3B3B3; /* Texto secundário (cinza claro) */
+  --primary-color: #D4AF37;
+  --primary-hover: #AA8C2C;
+  --bg-color: #0D0D0D;
+  --bg-light: #171717;
+  --text-dark: #F5F5F5; 
+  --text-light: #B3B3B3; 
 }
 
 * {
@@ -35,12 +31,9 @@ body {
   padding: 0 20px;
 }
 
-/* =========================================
-   Cabeçalho e Navegação (Nav)
-   ========================================= */
 header {
   background-color: #111111;
-  border-bottom: 1px solid rgba(212, 175, 55, 0.2); /* Linha dourada sutil */
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
   position: sticky;
   top: 0;
   z-index: 1000;
@@ -77,9 +70,6 @@ nav ul li a:hover {
   color: var(--primary-color);
 }
 
-/* =========================================
-   Seções Gerais
-   ========================================= */
 section {
   padding: 80px 20px;
   text-align: center;
@@ -88,22 +78,18 @@ section {
 section h2 {
   font-size: 2.2rem;
   margin-bottom: 40px;
-  color: var(--primary-color); /* Títulos em dourado */
+  color: var(--primary-color);
 }
 
 .bg-light {
   background-color: var(--bg-light);
 }
 
-/* =========================================
-   Hero (Apresentação Inicial)
-   ========================================= */
 .hero {
   height: 90vh;
   display: flex;
   align-items: center;
   justify-content: center;
-  /* Gradiente escuro sutil */
   background: linear-gradient(135deg, #0D0D0D 0%, #1A1A1A 100%);
 }
 
@@ -126,14 +112,11 @@ section h2 {
   margin-bottom: 30px;
 }
 
-/* =========================================
-   Botões
-   ========================================= */
 .btn {
   display: inline-block;
   padding: 12px 30px;
   background-color: var(--primary-color);
-  color: #000; /* Texto preto no botão dourado para contraste */
+  color: #000;
   border-radius: 5px;
   font-weight: 700;
   transition: background 0.3s ease;
@@ -159,9 +142,6 @@ section h2 {
   color: #000;
 }
 
-/* =========================================
-   Cards de Projetos
-   ========================================= */
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -179,7 +159,7 @@ section h2 {
 
 .card:hover {
   transform: translateY(-10px);
-  border-color: var(--primary-color); /* Borda fica dourada ao passar o mouse */
+  border-color: var(--primary-color);
 }
 
 .card h3 {
@@ -192,9 +172,6 @@ section h2 {
   margin-bottom: 20px;
 }
 
-/* =========================================
-   Skills (Tags)
-   ========================================= */
 .skills-list {
   display: flex;
   flex-wrap: wrap;
@@ -212,13 +189,10 @@ section h2 {
   box-shadow: 0 2px 10px rgba(0,0,0,0.2);
 }
 
-/* =========================================
-   Timeline / Experiência / Formação
-   ========================================= */
 .timeline-item {
   background: #151515;
   padding: 20px;
-  border-left: 4px solid var(--primary-color); /* Detalhe dourado */
+  border-left: 4px solid var(--primary-color);
   text-align: left;
   border-radius: 0 8px 8px 0;
   margin-bottom: 20px;
@@ -251,18 +225,12 @@ section h2 {
   color: var(--primary-color);
 }
 
-/* =========================================
-   Contato
-   ========================================= */
 .contato-info p {
   font-size: 1.2rem;
   margin-bottom: 15px;
   color: var(--text-light);
 }
 
-/* =========================================
-   Rodapé
-   ========================================= */
 footer {
   background-color: #050505;
   color: var(--text-light);
@@ -271,9 +239,6 @@ footer {
   border-top: 1px solid #2a2a2a;
 }
 
-/* =========================================
-   Responsividade (Telas Pequenas)
-   ========================================= */
 @media (max-width: 768px) {
   nav {
     flex-direction: column;
