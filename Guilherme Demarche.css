@@ -1,0 +1,286 @@
+/* =========================================
+   Reset Básico e Variáveis (Tema Preto e Dourado)
+   ========================================= */
+:root {
+  --primary-color: #D4AF37; /* Dourado elegante */
+  --primary-hover: #AA8C2C; /* Dourado escuro para interações */
+  --bg-color: #0D0D0D; /* Fundo preto principal */
+  --bg-light: #171717; /* Fundo preto ligeiramente mais claro para seções */
+  /* Mantive os nomes das variáveis de texto, mas inverti as cores para o modo escuro */
+  --text-dark: #F5F5F5; /* Texto principal (agora claro) */
+  --text-light: #B3B3B3; /* Texto secundário (cinza claro) */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  text-decoration: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* =========================================
+   Cabeçalho e Navegação (Nav)
+   ========================================= */
+header {
+  background-color: #111111;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2); /* Linha dourada sutil */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+nav h2 {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  letter-spacing: 1px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: var(--text-dark);
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: var(--primary-color);
+}
+
+/* =========================================
+   Seções Gerais
+   ========================================= */
+section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+  color: var(--primary-color); /* Títulos em dourado */
+}
+
+.bg-light {
+  background-color: var(--bg-light);
+}
+
+/* =========================================
+   Hero (Apresentação Inicial)
+   ========================================= */
+.hero {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Gradiente escuro sutil */
+  background: linear-gradient(135deg, #0D0D0D 0%, #1A1A1A 100%);
+}
+
+.hero-content {
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: var(--primary-color);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: var(--text-light);
+  margin-bottom: 30px;
+}
+
+/* =========================================
+   Botões
+   ========================================= */
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background-color: var(--primary-color);
+  color: #000; /* Texto preto no botão dourado para contraste */
+  border-radius: 5px;
+  font-weight: 700;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: var(--primary-hover);
+}
+
+.btn-secundario {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 20px;
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+  border-radius: 5px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-secundario:hover {
+  background-color: var(--primary-color);
+  color: #000;
+}
+
+/* =========================================
+   Cards de Projetos
+   ========================================= */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: #151515;
+  padding: 30px 20px;
+  border-radius: 10px;
+  border: 1px solid #2a2a2a;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border-color: var(--primary-color); /* Borda fica dourada ao passar o mouse */
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  color: var(--primary-color);
+}
+
+.card p {
+  color: var(--text-light);
+  margin-bottom: 20px;
+}
+
+/* =========================================
+   Skills (Tags)
+   ========================================= */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.skills-list span {
+  background-color: #111;
+  color: var(--primary-color);
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: 600;
+  border: 1px solid var(--primary-color);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+/* =========================================
+   Timeline / Experiência / Formação
+   ========================================= */
+.timeline-item {
+  background: #151515;
+  padding: 20px;
+  border-left: 4px solid var(--primary-color); /* Detalhe dourado */
+  text-align: left;
+  border-radius: 0 8px 8px 0;
+  margin-bottom: 20px;
+}
+
+.timeline-item .data {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--primary-hover);
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.formacao-list {
+  list-style: none;
+  text-align: left;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.formacao-list li {
+  background: #151515;
+  padding: 15px 20px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #2a2a2a;
+}
+
+.formacao-list li strong {
+  color: var(--primary-color);
+}
+
+/* =========================================
+   Contato
+   ========================================= */
+.contato-info p {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: var(--text-light);
+}
+
+/* =========================================
+   Rodapé
+   ========================================= */
+footer {
+  background-color: #050505;
+  color: var(--text-light);
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #2a2a2a;
+}
+
+/* =========================================
+   Responsividade (Telas Pequenas)
+   ========================================= */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}
